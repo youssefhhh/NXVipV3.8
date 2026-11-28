@@ -1405,7 +1405,7 @@
         /* PC Boost Tab */
         .opt-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 14px;
         }
 
@@ -4438,13 +4438,6 @@
                     </svg>
                     GFX
                 </button>
-                <button class="menu-tab" data-tab="1">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="12" cy="12" r="3" />
-                        <path d="M12 2v2M12 20v2" />
-                    </svg>
-                    Filters
-                </button>
                 <button class="menu-tab" data-tab="2">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
@@ -4494,11 +4487,11 @@
                             <div class="home-hero">
                                 <p class="home-eyebrow">NX VIP · Premium </p>
                                 <h1 class="home-title">GameLoop control panel</h1>
-                                <p class="home-lead">One app to change graphics, colors, PC tweaks, emulator settings,
+                                <p class="home-lead">One app to change graphics, PC tweaks, emulator settings,
                                     and recoil. Built for PUBG Mobile on GameLoop — pick a section below or follow the
                                     quick start.</p>
                                 <div class="home-pills">
-                                    <span class="home-pill"><strong>5</strong> modules</span>
+                                    <span class="home-pill"><strong>4</strong> modules</span>
                                     <span class="home-pill"><strong>GFX</strong> needs Connect</span>
                                     <span class="home-pill"><strong>F9</strong> recoil toggle</span>
                                 </div>
@@ -4520,7 +4513,7 @@
                                     <div class="home-step">
                                         <span class="home-step-num">3</span>
                                         <h3>Use other tabs</h3>
-                                        <p>Filters, boost, engine options, and recoil work anytime from the sidebar.</p>
+                                        <p>PC boost, engine options, and recoil work anytime from the sidebar.</p>
                                     </div>
                                 </div>
                             </div>
@@ -4542,20 +4535,6 @@
                                         </div>
                                         <span class="home-section-go">Open →</span>
                                     </button>
-                                    <button type="button" class="home-section-card" data-goto="1">
-                                        <span class="home-section-icon" aria-hidden="true">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                                <circle cx="12" cy="12" r="3" />
-                                                <path d="M12 2v2M12 20v2" />
-                                            </svg>
-                                        </span>
-                                        <div class="home-section-body">
-                                            <h3>Color filters</h3>
-                                            <p>15 presets — sharpness, HDR look, saturation, and visibility boosts. Tap
-                                                a filter to push it to GameLoop.</p>
-                                        </div>
-                                        <span class="home-section-go">Open →</span>
-                                    </button>
                                     <button type="button" class="home-section-card" data-goto="2">
                                         <span class="home-section-icon" aria-hidden="true">
                                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -4564,8 +4543,7 @@
                                         </span>
                                         <div class="home-section-body">
                                             <h3>PC boost</h3>
-                                            <p>Quick cleanup tasks for RAM and cache. Ping Guard and Turbo switches tune
-                                                network and emulator priority.</p>
+                                            <p>Quick cleanup tasks for RAM, cache, and Windows optimizations.</p>
                                         </div>
                                         <span class="home-section-go">Open →</span>
                                     </button>
@@ -4939,147 +4917,6 @@
                 </section>
 
                 <!-- ==========================================================
-                 TAB 1: COLOR FILTERS
-                 ========================================================== -->
-                <section class="tab-view" id="view-tab-1">
-                    <div class="filter-grid">
-                        <!-- Column 1: HDR & Clarity -->
-                        <div class="card filter-column">
-                            <div class="card-header">HDR & clarity</div>
-                            <button class="filter-btn" data-val="200">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#9d4ede"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <circle cx="12" cy="12" r="10" />
-                                    <path d="M12 8v8M8 12h8" />
-                                </svg>
-                                Sharpness Boost
-                            </button>
-                            <button class="filter-btn" data-val="201">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#9d4ede"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <circle cx="12" cy="12" r="10" />
-                                    <path d="M16.2 7.8l-8.4 8.4M7.8 7.8l8.4 8.4" />
-                                </svg>
-                                Ultra Clarity
-                            </button>
-                            <button class="filter-btn" data-val="202">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#9d4ede"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-                                </svg>
-                                HDR Simulation
-                            </button>
-                            <button class="filter-btn" data-val="203">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#9d4ede"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M12 2a10 10 0 0 0-10 10 10 10 0 0 0 10 10V2z" />
-                                </svg>
-                                Contrast Guard
-                            </button>
-                            <button class="filter-btn" data-val="204">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#9d4ede"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M2 10v4M6 6v12M10 3v18M14 8v8M18 5v14M22 10v4" />
-                                </svg>
-                                De-Noise Filter
-                            </button>
-                        </div>
-
-                        <!-- Column 2: Color Vibrance -->
-                        <div class="card filter-column">
-                            <div class="card-header">Color vibrance</div>
-                            <button class="filter-btn" data-val="210">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#f3a812"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" />
-                                    <circle cx="7.5" cy="10.5" r="1.5" fill="#ff415a" />
-                                    <circle cx="11.5" cy="7.5" r="1.5" fill="#f3a812" />
-                                    <circle cx="16.5" cy="9.5" r="1.5" fill="#9d4ede" />
-                                </svg>
-                                Vibrant Colors
-                            </button>
-                            <button class="filter-btn" data-val="211">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#f3a812"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M12 22a7 7 0 0 0 7-7c0-4.3-7-13-7-13S5 10.7 5 15a7 7 0 0 0 7 7z" />
-                                </svg>
-                                Deep Saturation
-                            </button>
-                            <button class="filter-btn" data-val="212">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#f3a812"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <circle cx="12" cy="12" r="10" />
-                                    <circle cx="12" cy="12" r="4" />
-                                    <path d="M12 2v4M12 18v4M2 12h4M18 12h4" />
-                                </svg>
-                                Cinematic Warmth
-                            </button>
-                            <button class="filter-btn" data-val="213">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#f3a812"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M20 12H4M12 4v16M17 17l-3-3M7 7l3 3M17 7l-3 3M7 17l3-3" />
-                                </svg>
-                                Cool Ice Tone
-                            </button>
-                            <button class="filter-btn" data-val="214">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#f3a812"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M23 7l-7 5 7 5V7z" />
-                                    <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
-                                </svg>
-                                Technicolor Preset
-                            </button>
-                        </div>
-
-                        <!-- Column 3: Esports Boost -->
-                        <div class="card filter-column">
-                            <div class="card-header">Esports & boost</div>
-                            <button class="filter-btn selected" data-val="220">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#00ebff"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
-                                    <path d="M3 3v5h5" />
-                                </svg>
-                                Neutral (default)
-                            </button>
-                            <button class="filter-btn" data-val="221">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#00ebff"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
-                                    <circle cx="12" cy="12" r="3" />
-                                </svg>
-                                Enemies Visibility
-                            </button>
-                            <button class="filter-btn" data-val="222">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#00ebff"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
-                                </svg>
-                                Low Latency Render
-                            </button>
-                            <button class="filter-btn" data-val="223">
-                                <svg class="filter-icon" viewBox="0 0 24 24" fill="none" stroke="#00ebff"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.38 5.38 0 0 1-4.4-4.4A8.9 8.9 0 0 0 12 3z" />
-                                </svg>
-                                Shadow Brightener
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Footer active filter alert -->
-                    <div class="filter-footer" id="filter-footer-info">
-                        <span id="filter-footer-dot" class="pulse-dot"
-                            style="background-color: var(--text-gray); box-shadow: none; animation: none;"></span>
-                        <span id="filter-footer-txt">Select a filter above, then switch to the GameLoop window to see
-                            the effect.</span>
-                    </div>
-                </section>
-
-                <!-- ==========================================================
                  TAB 2: OPTIMIZE PC
                  ========================================================== -->
                 <section class="tab-view" id="view-tab-2">
@@ -5140,72 +4977,6 @@
                                 Optimize system drives
                             </button>
 
-                        </div>
-
-                        <!-- Row 2 Card 1: Ping Optimizer -->
-                        <div class="card boost-card">
-                            <div class="card-header">Ping optimizer</div>
-                            <div class="toggle-container" id="toggle-ping-container">
-                                <div class="toggle-info">
-                                    <span class="toggle-title">Ping guard</span>
-                                    <span id="ping-toggle-desc" class="toggle-desc">Off</span>
-                                </div>
-                                <label class="switch">
-                                    <input type="checkbox" id="chk-ping-guard">
-                                    <span class="slider"></span>
-                                </label>
-                            </div>
-                            <div class="boost-meter" id="dial-ping-container">
-                                <div class="boost-meter-dial">
-                                    <div class="dial-wrapper" id="dial-ping-wrapper">
-                                        <svg class="dial-svg" viewBox="0 0 64 64">
-                                            <circle class="dial-track" cx="32" cy="32" r="30"></circle>
-                                            <circle class="dial-fill" id="dial-ping-fill" cx="32" cy="32" r="30">
-                                            </circle>
-                                        </svg>
-                                        <span class="dial-value" id="dial-ping-val">OFF</span>
-                                    </div>
-                                </div>
-                                <div class="boost-meter-side">
-                                    <span class="boost-meter-kicker">Status</span>
-                                    <span class="boost-meter-status" id="ping-meter-status">Inactive</span>
-                                    <span class="boost-meter-detail" id="ping-meter-detail">Network priority
-                                        normal</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Row 2 Card 2: Turbo Boost -->
-                        <div class="card boost-card">
-                            <div class="card-header">Turbo performance</div>
-                            <div class="toggle-container" id="toggle-turbo-container">
-                                <div class="toggle-info">
-                                    <span class="toggle-title">Turbo boost</span>
-                                    <span id="turbo-toggle-desc" class="toggle-desc">Off</span>
-                                </div>
-                                <label class="switch">
-                                    <input type="checkbox" id="chk-turbo-boost">
-                                    <span class="slider"></span>
-                                </label>
-                            </div>
-                            <div class="boost-meter turbo-meter" id="dial-turbo-container">
-                                <div class="boost-meter-dial">
-                                    <div class="dial-wrapper turbo-dial" id="dial-turbo-wrapper">
-                                        <svg class="dial-svg" viewBox="0 0 64 64">
-                                            <circle class="dial-track" cx="32" cy="32" r="30"></circle>
-                                            <circle class="dial-fill" id="dial-turbo-fill" cx="32" cy="32" r="30">
-                                            </circle>
-                                        </svg>
-                                        <span class="dial-value" id="dial-turbo-val">OFF</span>
-                                    </div>
-                                </div>
-                                <div class="boost-meter-side">
-                                    <span class="boost-meter-kicker">Status</span>
-                                    <span class="boost-meter-status" id="turbo-meter-status">Inactive</span>
-                                    <span class="boost-meter-detail" id="turbo-meter-detail">Standard emulator
-                                        priority</span>
-                                </div>
-                            </div>
                         </div>
                     </div>
                 </section>
@@ -5453,6 +5224,49 @@
 
                         <!-- Right Column: AI Vision Profiles -->
                         <div class="recoil-column">
+                            <!-- Card 0: HUD Detection Zones (Client-Saved Positions) -->
+                            <div class="card recoil-subcard" id="hud-calibration-card">
+                                <div class="card-header" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                                    <div style="display: flex; align-items: center;">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="subcard-icon"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="10" height="10" rx="1"/></svg>
+                                        <span>HUD Detection Zones (تحديد مكان السلاح والأسكوب)</span>
+                                    </div>
+                                    <button class="option-btn btn-manage-sub" id="btn-calib-reset" type="button" title="Clear saved zones and return to auto-search">
+                                        ↺ Reset Auto
+                                    </button>
+                                </div>
+                                <div style="font-size: 0.72rem; color: var(--muted); margin-bottom: 10px; line-height: 1.4;">
+                                    Select your exact Weapon Slots &amp; Scope icon once — saved locally on your PC so detection stays locked without searching.
+                                </div>
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px;">
+                                    <div style="background: rgba(255,255,255,0.025); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 8px 10px;">
+                                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 3px;">
+                                            <span style="font-size: 0.7rem; color: var(--muted); font-weight: 600;">Weapon Slots</span>
+                                            <span id="badge-calib-weapon" style="font-size: 0.65rem; font-weight: 700; padding: 1px 6px; border-radius: 4px; background: rgba(255,255,255,0.06); color: var(--muted);">Auto</span>
+                                        </div>
+                                        <div id="lbl-calib-weapon-coords" style="font-size: 0.68rem; color: var(--text); font-family: monospace; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Auto-Search</div>
+                                    </div>
+                                    <div style="background: rgba(255,255,255,0.025); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 8px 10px;">
+                                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 3px;">
+                                            <span style="font-size: 0.7rem; color: var(--muted); font-weight: 600;">Scope Icon</span>
+                                            <span id="badge-calib-scope" style="font-size: 0.65rem; font-weight: 700; padding: 1px 6px; border-radius: 4px; background: rgba(255,255,255,0.06); color: var(--muted);">Auto</span>
+                                        </div>
+                                        <div id="lbl-calib-scope-coords" style="font-size: 0.68rem; color: var(--text); font-family: monospace; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Auto-Search</div>
+                                    </div>
+                                </div>
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+                                    <button class="option-btn selected" id="btn-calib-all" type="button" style="grid-column: 1 / -1; height: 34px; font-weight: 600;">
+                                        🎯 Set Weapon &amp; Scope Locations (تحديد الكل)
+                                    </button>
+                                    <button class="option-btn" id="btn-calib-weapon" type="button" style="height: 32px; font-size: 0.74rem;">
+                                        🔫 Pick Weapon Slots
+                                    </button>
+                                    <button class="option-btn" id="btn-calib-scope" type="button" style="height: 32px; font-size: 0.74rem;">
+                                        🔭 Pick Scope Icon
+                                    </button>
+                                </div>
+                            </div>
+
                             <!-- Card 1: Weapon Recognition Panel -->
                             <div class="card recoil-subcard">
                                 <div class="card-header" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px;">
@@ -6195,9 +6009,6 @@
         const AppState = {
             isGameLoopConnected: false,
             activeTab: 'home',
-            selectedFilter: 220,
-            isPingGuardActive: false,
-            isTurboBoostActive: false,
             isRecoilStabilizerActive: false,
             recoilStrength: 4
         };
@@ -6260,7 +6071,7 @@
             if (AppState.isGameLoopConnected) {
                 foot.classList.add('connected');
                 txt.textContent = 'Linked';
-                if (hint) hint.textContent = 'You can Apply GFX changes and use filters anytime.';
+                if (hint) hint.textContent = 'You can Apply GFX changes and use other tabs anytime.';
             } else {
                 foot.classList.remove('connected');
                 txt.textContent = 'Not linked';
@@ -6294,7 +6105,6 @@
                 const meta = {
                     home: { t: "Home", s: "Overview & modules" },
                     0: { t: "GFX", s: "Connect → Apply" },
-                    1: { t: "Filters", s: "" },
                     2: { t: "PC Boost", s: "" },
                     3: { t: "GameLoop", s: "" },
                     4: { t: "Recoil", s: "F9" },
@@ -6479,43 +6289,7 @@
         }
 
         /* ==========================================================
-           G. TAB 1: COLOR FILTERS CONTROLLER
-           ========================================================== */
-        const elFilterBtns = document.querySelectorAll('.filter-btn');
-        const elFilterFooter = document.getElementById('filter-footer-info');
-        const elFilterFooterTxt = document.getElementById('filter-footer-txt');
-        const elFilterFooterDot = document.getElementById('filter-footer-dot');
-
-        elFilterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                elFilterBtns.forEach(b => b.classList.remove('selected'));
-                btn.classList.add('selected');
-
-                const val = parseInt(btn.dataset.val);
-                AppState.selectedFilter = val;
-
-                sendToCpp("apply_color_filter", { filterId: val });
-
-                if (val !== 220) {
-                    elFilterFooter.classList.add('active');
-                    elFilterFooterTxt.textContent = `Filter "${btn.textContent.trim()}" active — switch to GameLoop to see it.`;
-                    elFilterFooterDot.style.backgroundColor = 'var(--text-green)';
-                    elFilterFooterDot.style.boxShadow = '0 0 8px var(--text-green)';
-                    elFilterFooterDot.style.animation = 'pulse-aura 2s infinite ease-in-out';
-
-                    showToast("Filter applied", btn.textContent.trim());
-                } else {
-                    elFilterFooter.classList.remove('active');
-                    elFilterFooterTxt.textContent = "Select a filter above, then switch to the GameLoop window to see the effect.";
-                    elFilterFooterDot.style.backgroundColor = 'var(--text-gray)';
-                    elFilterFooterDot.style.boxShadow = 'none';
-                    elFilterFooterDot.style.animation = 'none';
-                }
-            });
-        });
-
-        /* ==========================================================
-           H. TAB 2: PC OPTIMIZATIONS ACTIONS
+           G. TAB 2: PC OPTIMIZATIONS ACTIONS
            ========================================================== */
         // Cache cleanup / system buttons triggers
         document.querySelectorAll('.opt-btn').forEach(btn => {
@@ -6683,240 +6457,6 @@
 
                 // Loader stays open until C++ background thread completes and sends WM_ADB_TASK_COMPLETE
             });
-        }
-
-        // Latency/Ping Guard switch toggle
-        const elPingChk = document.getElementById('chk-ping-guard');
-        const elPingDesc = document.getElementById('ping-toggle-desc');
-        const elPingFill = document.getElementById('dial-ping-fill');
-        const elPingVal = document.getElementById('dial-ping-val');
-        const elPingDialWrap = document.getElementById('dial-ping-wrapper');
-        const elPingDialBox = document.getElementById('dial-ping-container');
-        const elPingMeterStatus = document.getElementById('ping-meter-status');
-        const elPingMeterDetail = document.getElementById('ping-meter-detail');
-
-        const elTurboFill = document.getElementById('dial-turbo-fill');
-        const elTurboVal = document.getElementById('dial-turbo-val');
-        const elTurboDialWrap = document.getElementById('dial-turbo-wrapper');
-        const elTurboDialBox = document.getElementById('dial-turbo-container');
-        const elTurboMeterStatus = document.getElementById('turbo-meter-status');
-        const elTurboMeterDetail = document.getElementById('turbo-meter-detail');
-
-        const DIAL_CIRC = 188.4;
-        let pingDialAnimToken = null;
-        let turboDialAnimToken = null;
-
-        function easeOutCubic(t) {
-            return 1 - Math.pow(1 - t, 3);
-        }
-
-        function getDialRatio(fillEl) {
-            const offset = parseFloat(fillEl.style.strokeDashoffset);
-            if (Number.isNaN(offset)) return 0;
-            return Math.max(0, Math.min(1, 1 - offset / DIAL_CIRC));
-        }
-
-        function cancelDialAnim(token) {
-            if (token) token.cancelled = true;
-        }
-
-        function animatePerformanceDial(config) {
-            const {
-                fillEl, valEl, wrapperEl, containerEl,
-                fromRatio, toRatio, fromValue, toValue, valueSuffix,
-                strokeColor, textColor, duration = 1100
-            } = config;
-
-            const token = { cancelled: false };
-            const startOffset = DIAL_CIRC - DIAL_CIRC * fromRatio;
-            const endOffset = DIAL_CIRC - DIAL_CIRC * toRatio;
-            const startTime = performance.now();
-
-            if (strokeColor) fillEl.style.stroke = strokeColor;
-            if (textColor) valEl.style.color = textColor;
-
-            wrapperEl.classList.add('dial-animating');
-            containerEl.classList.add('is-filling');
-
-            function frame(now) {
-                if (token.cancelled) return;
-
-                const t = Math.min(1, (now - startTime) / duration);
-                const eased = easeOutCubic(t);
-
-                fillEl.style.strokeDashoffset = startOffset + (endOffset - startOffset) * eased;
-
-                const currentVal = Math.round(fromValue + (toValue - fromValue) * eased);
-                if (toRatio === 0 && t >= 0.92) {
-                    valEl.textContent = 'OFF';
-                } else if (valueSuffix === 'ms') {
-                    valEl.textContent = `${currentVal}ms`;
-                } else {
-                    valEl.textContent = `${currentVal}%`;
-                }
-
-                if (t < 1) {
-                    requestAnimationFrame(frame);
-                } else {
-                    fillEl.style.strokeDashoffset = endOffset;
-                    if (toRatio > 0) {
-                        valEl.textContent = valueSuffix === 'ms' ? `${toValue}ms` : `${toValue}%`;
-                        wrapperEl.classList.add('dial-active');
-                    } else {
-                        valEl.textContent = 'OFF';
-                        valEl.style.color = 'var(--text-white)';
-                        fillEl.style.stroke = 'var(--text-gray)';
-                        wrapperEl.classList.remove('dial-active');
-                    }
-                    wrapperEl.classList.remove('dial-animating');
-                    containerEl.classList.remove('is-filling');
-                }
-            }
-
-            requestAnimationFrame(frame);
-            return token;
-        }
-
-        document.getElementById('toggle-ping-container').addEventListener('click', (e) => {
-            if (e.target.tagName === 'INPUT') return; // avoid double click with checkbox
-            elPingChk.checked = !elPingChk.checked;
-            triggerPingGuardState(elPingChk.checked);
-        });
-
-        elPingChk.addEventListener('change', () => {
-            triggerPingGuardState(elPingChk.checked);
-        });
-
-        function triggerPingGuardState(isActive) {
-            AppState.isPingGuardActive = isActive;
-            sendToCpp("toggle_ping_guard", { enabled: isActive });
-
-            cancelDialAnim(pingDialAnimToken);
-            const fromRatio = getDialRatio(elPingFill);
-
-            if (isActive) {
-                elPingDesc.textContent = "On";
-                elPingDesc.style.color = "var(--text-green)";
-                elPingDialBox.classList.add('is-active');
-                if (elPingMeterStatus) elPingMeterStatus.textContent = 'Active';
-                if (elPingMeterDetail) elPingMeterDetail.textContent = 'Latency guard · optimizing route';
-
-                const fromVal = fromRatio <= 0 ? 0 : Math.round(88 * fromRatio);
-                pingDialAnimToken = animatePerformanceDial({
-                    fillEl: elPingFill,
-                    valEl: elPingVal,
-                    wrapperEl: elPingDialWrap,
-                    containerEl: elPingDialBox,
-                    fromRatio,
-                    toRatio: 0.88,
-                    fromValue: fromVal,
-                    toValue: 88,
-                    valueSuffix: 'ms',
-                    strokeColor: 'var(--text-green)',
-                    textColor: 'var(--text-green)',
-                    duration: 1000
-                });
-
-                appendLog("Ping guard activated.");
-                showToast("Ping guard", "On");
-            } else {
-                elPingDesc.textContent = "Off";
-                elPingDesc.style.color = "var(--text-gray)";
-                elPingDialBox.classList.remove('is-active');
-                if (elPingMeterStatus) elPingMeterStatus.textContent = 'Inactive';
-                if (elPingMeterDetail) elPingMeterDetail.textContent = 'Network priority normal';
-
-                const fromVal = Math.round(88 * fromRatio);
-                pingDialAnimToken = animatePerformanceDial({
-                    fillEl: elPingFill,
-                    valEl: elPingVal,
-                    wrapperEl: elPingDialWrap,
-                    containerEl: elPingDialBox,
-                    fromRatio,
-                    toRatio: 0,
-                    fromValue: fromVal,
-                    toValue: 0,
-                    valueSuffix: 'ms',
-                    strokeColor: 'var(--text-gray)',
-                    textColor: 'var(--text-white)',
-                    duration: 700
-                });
-
-                appendLog("Ping guard deactivated.");
-            }
-        }
-
-        // Turbo Boost performance switch toggle
-        const elTurboChk = document.getElementById('chk-turbo-boost');
-        const elTurboDesc = document.getElementById('turbo-toggle-desc');
-
-        document.getElementById('toggle-turbo-container').addEventListener('click', (e) => {
-            if (e.target.tagName === 'INPUT') return;
-            elTurboChk.checked = !elTurboChk.checked;
-            triggerTurboBoostState(elTurboChk.checked);
-        });
-
-        elTurboChk.addEventListener('change', () => {
-            triggerTurboBoostState(elTurboChk.checked);
-        });
-
-        function triggerTurboBoostState(isActive) {
-            AppState.isTurboBoostActive = isActive;
-            sendToCpp("toggle_turbo_boost", { enabled: isActive });
-
-            cancelDialAnim(turboDialAnimToken);
-            const fromRatio = getDialRatio(elTurboFill);
-
-            if (isActive) {
-                elTurboDesc.textContent = "On";
-                elTurboDesc.style.color = "var(--text-green)";
-                elTurboDialBox.classList.add('is-active');
-                if (elTurboMeterStatus) elTurboMeterStatus.textContent = 'Active';
-                if (elTurboMeterDetail) elTurboMeterDetail.textContent = 'GameLoop high priority mode';
-
-                const fromVal = fromRatio <= 0 ? 0 : Math.round(95 * fromRatio);
-                turboDialAnimToken = animatePerformanceDial({
-                    fillEl: elTurboFill,
-                    valEl: elTurboVal,
-                    wrapperEl: elTurboDialWrap,
-                    containerEl: elTurboDialBox,
-                    fromRatio,
-                    toRatio: 0.95,
-                    fromValue: fromVal,
-                    toValue: 95,
-                    valueSuffix: '%',
-                    strokeColor: 'var(--gold)',
-                    textColor: 'var(--gold)',
-                    duration: 1100
-                });
-
-                appendLog("Turbo boost activated.");
-                showToast("Turbo", "On");
-            } else {
-                elTurboDesc.textContent = "Off";
-                elTurboDesc.style.color = "var(--text-gray)";
-                elTurboDialBox.classList.remove('is-active');
-                if (elTurboMeterStatus) elTurboMeterStatus.textContent = 'Inactive';
-                if (elTurboMeterDetail) elTurboMeterDetail.textContent = 'Standard emulator priority';
-
-                const fromVal = Math.round(95 * fromRatio);
-                turboDialAnimToken = animatePerformanceDial({
-                    fillEl: elTurboFill,
-                    valEl: elTurboVal,
-                    wrapperEl: elTurboDialWrap,
-                    containerEl: elTurboDialBox,
-                    fromRatio,
-                    toRatio: 0,
-                    fromValue: fromVal,
-                    toValue: 0,
-                    valueSuffix: '%',
-                    strokeColor: 'var(--text-gray)',
-                    textColor: 'var(--text-white)',
-                    duration: 700
-                });
-
-                appendLog("Turbo boost stopped.");
-            }
         }
 
         /* ==========================================================
@@ -7754,6 +7294,20 @@
             });
         }
 
+        // HUD Detection Zone Calibration Buttons
+        document.getElementById('btn-calib-all')?.addEventListener('click', () => {
+            sendToCpp("calibrate_all_zones", {});
+        });
+        document.getElementById('btn-calib-weapon')?.addEventListener('click', () => {
+            sendToCpp("calibrate_weapon_zones", {});
+        });
+        document.getElementById('btn-calib-scope')?.addEventListener('click', () => {
+            sendToCpp("calibrate_scope_zone", {});
+        });
+        document.getElementById('btn-calib-reset')?.addEventListener('click', () => {
+            sendToCpp("reset_hud_calibration", {});
+        });
+
         // Recoil Hotkeys Custom Recorder
         const elBtnRecoilKeys = document.getElementById('btn-recoil-keys');
         const elLblRecoilKeys = document.getElementById('lbl-recoil-keys');
@@ -8096,6 +7650,40 @@
                         elHUDLock.classList.remove('selected');
                         elHUDLock.innerHTML = '<span>🔓 HUD Position Unlocked</span>';
                     }
+                }
+            },
+
+            setHudCalibration: function (info) {
+                if (!info) return;
+                const bW = document.getElementById('badge-calib-weapon');
+                const lW = document.getElementById('lbl-calib-weapon-coords');
+                const bS = document.getElementById('badge-calib-scope');
+                const lS = document.getElementById('lbl-calib-scope-coords');
+                if (bW && lW) {
+                    if (info.weaponLocked) {
+                        bW.textContent = info.slotCount > 1 ? `Locked (${info.slotCount})` : 'Locked';
+                        bW.style.background = 'rgba(74, 222, 128, 0.14)';
+                        bW.style.color = 'var(--ok)';
+                    } else {
+                        bW.textContent = 'Auto';
+                        bW.style.background = 'rgba(255, 255, 255, 0.06)';
+                        bW.style.color = 'var(--muted)';
+                    }
+                    lW.textContent = info.slotsText || 'Auto-Search';
+                    lW.title = info.slotsText || 'Auto-Search';
+                }
+                if (bS && lS) {
+                    if (info.scopeLocked) {
+                        bS.textContent = 'Locked';
+                        bS.style.background = 'rgba(74, 222, 128, 0.14)';
+                        bS.style.color = 'var(--ok)';
+                    } else {
+                        bS.textContent = 'Auto';
+                        bS.style.background = 'rgba(255, 255, 255, 0.06)';
+                        bS.style.color = 'var(--muted)';
+                    }
+                    lS.textContent = info.scopeText || 'Auto-Search';
+                    lS.title = info.scopeText || 'Auto-Search';
                 }
             },
 
