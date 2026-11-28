@@ -5236,9 +5236,13 @@
                                     </button>
                                 </div>
                                 <div style="font-size: 0.72rem; color: var(--muted); margin-bottom: 10px; line-height: 1.4;">
-                                    Select your exact Weapon Slots &amp; Scope icon once — saved locally on your PC so detection stays locked without searching.
+                                    Press <strong>F1</strong> in-game to take a screenshot, then select Weapon Slots &amp; Scope from it (اضغط <strong>F1</strong> لأخذ اسكرين شوت ثم حدد منه).
                                 </div>
                                 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px;">
+                                    <div style="grid-column: 1 / -1; background: rgba(255,255,255,0.025); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 7px 10px; display: flex; align-items: center; justify-content: space-between;">
+                                        <span style="font-size: 0.7rem; color: var(--muted); font-weight: 600;">F1 Screenshot</span>
+                                        <span id="lbl-calib-f1-status" style="font-size: 0.68rem; color: var(--muted); font-family: monospace;">Live Capture (Press F1)</span>
+                                    </div>
                                     <div style="background: rgba(255,255,255,0.025); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 8px 10px;">
                                         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 3px;">
                                             <span style="font-size: 0.7rem; color: var(--muted); font-weight: 600;">Weapon Slots</span>
@@ -5263,6 +5267,12 @@
                                     </button>
                                     <button class="option-btn" id="btn-calib-scope" type="button" style="height: 32px; font-size: 0.74rem;">
                                         🔭 Pick Scope Icon
+                                    </button>
+                                    <button class="option-btn" id="btn-calib-f1" type="button" style="height: 30px; font-size: 0.72rem;">
+                                        📸 Screenshot [F1]
+                                    </button>
+                                    <button class="option-btn" id="btn-clear-f1-shot" type="button" style="height: 30px; font-size: 0.72rem; display: none;">
+                                        ✕ Clear F1
                                     </button>
                                 </div>
                             </div>
@@ -7295,6 +7305,12 @@
         }
 
         // HUD Detection Zone Calibration Buttons
+        document.getElementById('btn-calib-f1')?.addEventListener('click', () => {
+            sendToCpp("capture_f1_screenshot", {});
+        });
+        document.getElementById('btn-clear-f1-shot')?.addEventListener('click', () => {
+            sendToCpp("clear_f1_screenshot", {});
+        });
         document.getElementById('btn-calib-all')?.addEventListener('click', () => {
             sendToCpp("calibrate_all_zones", {});
         });
@@ -7659,6 +7675,15 @@
                 const lW = document.getElementById('lbl-calib-weapon-coords');
                 const bS = document.getElementById('badge-calib-scope');
                 const lS = document.getElementById('lbl-calib-scope-coords');
+                const f1El = document.getElementById('lbl-calib-f1-status');
+                const f1ClearBtn = document.getElementById('btn-clear-f1-shot');
+                if (f1El) {
+                    f1El.textContent = info.hasF1Screenshot ? 'Ready (Saved Screenshot)' : 'Live Capture (Press F1)';
+                    f1El.style.color = info.hasF1Screenshot ? 'var(--ok)' : 'var(--muted)';
+                }
+                if (f1ClearBtn) {
+                    f1ClearBtn.style.display = info.hasF1Screenshot ? 'inline-flex' : 'none';
+                }
                 if (bW && lW) {
                     if (info.weaponLocked) {
                         bW.textContent = info.slotCount > 1 ? `Locked (${info.slotCount})` : 'Locked';
