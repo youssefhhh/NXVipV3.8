@@ -5268,12 +5268,6 @@
                                     <button class="option-btn" id="btn-calib-scope" type="button" style="height: 32px; font-size: 0.74rem;">
                                         🔭 Pick Scope Icon
                                     </button>
-                                    <button class="option-btn" id="btn-calib-f1" type="button" style="height: 30px; font-size: 0.72rem;">
-                                        📸 Screenshot [F1]
-                                    </button>
-                                    <button class="option-btn" id="btn-clear-f1-shot" type="button" style="height: 30px; font-size: 0.72rem; display: none;">
-                                        ✕ Clear F1
-                                    </button>
                                 </div>
                             </div>
 
@@ -7305,12 +7299,6 @@
         }
 
         // HUD Detection Zone Calibration Buttons
-        document.getElementById('btn-calib-f1')?.addEventListener('click', () => {
-            sendToCpp("capture_f1_screenshot", {});
-        });
-        document.getElementById('btn-clear-f1-shot')?.addEventListener('click', () => {
-            sendToCpp("clear_f1_screenshot", {});
-        });
         document.getElementById('btn-calib-all')?.addEventListener('click', () => {
             sendToCpp("calibrate_all_zones", {});
         });
@@ -7676,13 +7664,9 @@
                 const bS = document.getElementById('badge-calib-scope');
                 const lS = document.getElementById('lbl-calib-scope-coords');
                 const f1El = document.getElementById('lbl-calib-f1-status');
-                const f1ClearBtn = document.getElementById('btn-clear-f1-shot');
                 if (f1El) {
                     f1El.textContent = info.hasF1Screenshot ? 'Ready (Saved Screenshot)' : 'Live Capture (Press F1)';
                     f1El.style.color = info.hasF1Screenshot ? 'var(--ok)' : 'var(--muted)';
-                }
-                if (f1ClearBtn) {
-                    f1ClearBtn.style.display = info.hasF1Screenshot ? 'inline-flex' : 'none';
                 }
                 if (bW && lW) {
                     if (info.weaponLocked) {
